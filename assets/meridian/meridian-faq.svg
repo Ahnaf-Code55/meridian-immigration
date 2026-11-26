@@ -1,0 +1,34 @@
+<svg fill="none" style="height: auto;" viewBox="0 0 559 358" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <!-- Open Passport & Boarding Pass Editorial Line-Art -->
+  <g stroke="#111111" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Left passport cover -->
+    <rect x="64" y="88" width="174" height="218" rx="16" fill="#F8F0EA"/>
+    <!-- Right passport page -->
+    <rect x="238" y="88" width="174" height="218" rx="16" fill="#FFFFFF"/>
+    <!-- Center spine -->
+    <line x1="238" y1="96" x2="238" y2="298" stroke-width="5"/>
+    <!-- Photo box on left page -->
+    <rect x="92" y="126" width="66" height="82" rx="8" fill="#FCE6E4"/>
+    <circle cx="125" cy="155" r="14" fill="#FF5400" stroke="#111111" stroke-width="3.5"/>
+    <path d="M104 196C106 180 116 174 125 174C134 174 144 180 146 196" fill="#FF5400"/>
+    <!-- Lines beside photo -->
+    <line x1="172" y1="142" x2="216" y2="142"/>
+    <line x1="172" y1="164" x2="210" y2="164"/>
+    <line x1="172" y1="186" x2="214" y2="186"/>
+    <!-- MRZ lines bottom left -->
+    <line x1="92" y1="244" x2="214" y2="244" stroke-dasharray="10 7"/>
+    <line x1="92" y1="266" x2="214" y2="266" stroke-dasharray="16 8"/>
+    <!-- Visa Stamp 1 on right page (Approved Circle) -->
+    <circle cx="316" cy="154" r="36" stroke="#FF5400" stroke-width="4" stroke-dasharray="7 5"/>
+    <path d="M300 154L311 165L334 140" stroke="#FF5400" stroke-width="5"/>
+    <!-- Visa Stamp 2 (Maple / North Star diamond) -->
+    <rect x="274" y="218" width="104" height="52" rx="8" stroke="#111111" stroke-width="3.5"/>
+    <line x1="292" y1="238" x2="360" y2="238" stroke-width="3.5"/>
+    <line x1="292" y1="254" x2="340" y2="254" stroke-width="3.5"/>
+    <!-- Gliding Paper Plane & Compass top right -->
+    <path d="M396 68C434 38 486 44 516 74" stroke="#FF5400" stroke-width="4" stroke-dasharray="9 9"/>
+    <path d="M446 122L526 78L484 156L470 132L446 122Z" fill="#FF5400" stroke="#111111" stroke-width="4"/>
+    <!-- Small floating compass star bottom right -->
+    <path d="M482 224L490 248L514 256L490 264L482 288L474 264L450 256L474 248L482 224Z" fill="#FF5400" stroke="#111111" stroke-width="3.5"/>
+  </g>
+</svg>

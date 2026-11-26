@@ -1,0 +1,22 @@
+<svg width="620" height="460" viewBox="0 0 620 460" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Folded 3-panel map -->
+  <polygon points="56,110 218,74 218,366 56,402" fill="#F8F0EA" stroke="#FF5400" stroke-width="6" stroke-linejoin="round"/>
+  <polygon points="218,74 398,116 398,408 218,366" fill="#FCE6E4" stroke="#FF5400" stroke-width="6" stroke-linejoin="round"/>
+  <polygon points="398,116 564,78 564,370 398,408" fill="#F8F0EA" stroke="#FF5400" stroke-width="6" stroke-linejoin="round"/>
+  <!-- Latitude / Meridian Grid Lines -->
+  <path d="M90 240C170 210 260 250 350 220C430 194 490 220 535 198" stroke="#FF5400" stroke-width="3" stroke-opacity="0.35" stroke-dasharray="8 8"/>
+  <path d="M90 315C180 285 270 325 360 295C440 270 495 292 535 274" stroke="#FF5400" stroke-width="3" stroke-opacity="0.35" stroke-dasharray="8 8"/>
+  <!-- Bold Route Arc connecting Vancouver -> Toronto -> New York -->
+  <path d="M138 228C190 156 266 150 318 224C362 286 436 276 486 196" stroke="#FF5400" stroke-width="6" stroke-linecap="round" stroke-dasharray="14 10"/>
+  <!-- Pin 1 (West Coast) -->
+  <circle cx="138" cy="228" r="14" fill="#FF5400"/>
+  <circle cx="138" cy="228" r="6" fill="#F8F0EA"/>
+  <!-- Pin 2 (Toronto HQ - large marker) -->
+  <path d="M318 152C296 152 278 170 278 192C278 222 318 258 318 258C318 258 358 222 358 192C358 170 340 152 318 152Z" fill="#FF5400"/>
+  <circle cx="318" cy="192" r="14" fill="#F8F0EA"/>
+  <!-- Pin 3 (US East / NYC) -->
+  <circle cx="486" cy="196" r="14" fill="#FF5400"/>
+  <circle cx="486" cy="196" r="6" fill="#F8F0EA"/>
+  <!-- Floating Compass Star top right -->
+  <path d="M510 38L517 62L541 69L517 76L510 100L503 76L479 69L503 62L510 38Z" fill="#FF5400"/>
+</svg>

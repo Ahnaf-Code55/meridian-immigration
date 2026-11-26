@@ -1,0 +1,25 @@
+<svg width="587" height="410" viewBox="0 0 587 410" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Warm rising sun / meridian arc -->
+  <circle cx="294" cy="245" r="142" fill="#FF5400"/>
+  <circle cx="294" cy="245" r="110" stroke="#F8F0EA" stroke-width="3" stroke-dasharray="10 10"/>
+  <!-- Sweeping flight arc -->
+  <path d="M58 214C142 84 410 56 516 140" stroke="#F8F0EA" stroke-width="5" stroke-linecap="round" stroke-dasharray="12 12"/>
+  <path d="M498 118L538 148L490 156L504 140L498 118Z" fill="#FF5400" stroke="#F8F0EA" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Stylized Toronto CN Tower + North American Skyline Silhouette -->
+  <g fill="#F8F0EA" stroke="#FF5400" stroke-width="4" stroke-linejoin="round">
+    <rect x="64" y="250" width="54" height="118" rx="4"/>
+    <rect x="128" y="210" width="60" height="158" rx="4"/>
+    <!-- CN Tower needle & pod -->
+    <path d="M254 368L264 166H282L292 368H254Z"/>
+    <ellipse cx="273" cy="158" rx="28" ry="12"/>
+    <line x1="273" y1="68" x2="273" y2="146" stroke="#F8F0EA" stroke-width="6" stroke-linecap="round"/>
+    <line x1="273" y1="68" x2="273" y2="146" stroke="#FF5400" stroke-width="3" stroke-linecap="round"/>
+    <!-- Right skyline towers -->
+    <rect x="314" y="196" width="66" height="172" rx="4"/>
+    <rect x="392" y="230" width="56" height="138" rx="4"/>
+    <rect x="460" y="264" width="62" height="104" rx="4"/>
+  </g>
+  <!-- Horizon line & waves -->
+  <line x1="34" y1="368" x2="554" y2="368" stroke="#FF5400" stroke-width="6" stroke-linecap="round"/>
+  <path d="M120 388C160 378 200 398 240 388C280 378 320 398 360 388C400 378 440 398 480 388" stroke="#FF5400" stroke-width="4.5" stroke-linecap="round"/>
+</svg>

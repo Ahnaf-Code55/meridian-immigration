@@ -1,0 +1,14 @@
+<svg width="563" height="323" viewBox="0 0 563 323" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Dashed sweeping flight trail -->
+  <path d="M32 264C128 286 196 196 174 152C154 112 96 144 128 196C166 258 294 218 378 134" stroke="#FE6524" stroke-width="6" stroke-linecap="round" stroke-dasharray="14 12"/>
+  <!-- Approval Stamp Seal left -->
+  <g transform="rotate(-12 104 94)">
+    <circle cx="104" cy="94" r="52" fill="#F8F0EA" stroke="#FE6524" stroke-width="5"/>
+    <circle cx="104" cy="94" r="38" stroke="#FE6524" stroke-width="3" stroke-dasharray="6 5"/>
+    <path d="M87 94L99 106L124 80" stroke="#FE6524" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- Crisp Paper Airplane right -->
+  <path d="M356 122L534 52L462 214L426 164L356 122Z" fill="#FE6524"/>
+  <path d="M534 52L426 164L430 218L462 184" fill="#F8F0EA" stroke="#FE6524" stroke-width="5" stroke-linejoin="round"/>
+  <line x1="534" y1="52" x2="426" y2="164" stroke="#F8F0EA" stroke-width="4" stroke-linecap="round"/>
+</svg>
